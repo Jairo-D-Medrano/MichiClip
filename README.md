@@ -4,6 +4,8 @@ App para animar **cuadro por cuadro** en el teléfono (algo como FlipaClip, con 
 
 Versión actual: **1.9** (versionCode 11)
 
+> 🐱 Creada con la ayuda de una inteligencia artificial (**Claude**, de Anthropic) y abierta para todas las personas que quieran usarla, aprenderla o mejorarla para trabajar y crear sus animaciones.
+
 ## Qué tiene
 - Lápiz con 7 pinceles, borrador, relleno, formas, texto, lazo (con perspectiva), cuentagotas, simetría y regla
 - Hasta 6 capas con modos de mezcla, recorte y bloqueo de transparencia; papel cebolla; cuadrícula
@@ -49,4 +51,7 @@ python3 test/test10.py           # ejemplo de prueba
 Las pruebas esperan el servidor en `http://127.0.0.1:8765/index.html` (carpeta `dist/`). `test/gifhash.py` compara hashes de GIF de referencia para detectar cambios en la salida.
 
 ## Licencia
-Pendiente de elegir por el autor.
+[MIT](LICENSE): puedes usarla, copiarla, modificarla y compartirla, incluso para trabajo comercial, solo conservando el aviso de la licencia.
+
+## Contribuir
+Todas las ideas y mejoras son bienvenidas: abre un *issue* con lo que falta o un *pull request*. Ideas pendientes: fotogramas clave con movimiento entre ellos, que el fondo importado siga en los cuadros nuevos, mover y escalar un cuadro o capa entera, y probar bien el APK en distintos teléfonos.
