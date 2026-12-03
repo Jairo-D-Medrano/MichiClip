@@ -4,7 +4,7 @@ App para animar **cuadro por cuadro** en el teléfono (algo como FlipaClip, con 
 
 Versión actual: **1.9** (versionCode 11)
 
-> 🐱 Creada con la ayuda de una inteligencia artificial (**Claude**, de Anthropic) y abierta para todas las personas que quieran usarla, aprenderla o mejorarla para trabajar y crear sus animaciones.
+> 🐱 Creada con la ayuda de una inteligencia artificial (**Claude**, de Anthropic) y abierta para todas las personas que quieran usarla para trabajar y crear sus animaciones. Si algo falla o se te ocurre algo, déjalo en [Issues](../../issues): tus comentarios ayudan a arreglarla.
 
 ## Qué tiene
 - Lápiz con 7 pinceles, borrador, relleno, formas, texto, lazo (con perspectiva), cuentagotas, simetría y regla
@@ -53,5 +53,17 @@ Las pruebas esperan el servidor en `http://127.0.0.1:8765/index.html` (carpeta `
 ## Licencia
 [MIT](LICENSE): puedes usarla, copiarla, modificarla y compartirla, incluso para trabajo comercial, solo conservando el aviso de la licencia.
 
-## Contribuir
-Todas las ideas y mejoras son bienvenidas: abre un *issue* con lo que falta o un *pull request*. Ideas pendientes: fotogramas clave con movimiento entre ellos, que el fondo importado siga en los cuadros nuevos, mover y escalar un cuadro o capa entera, y probar bien el APK en distintos teléfonos.
+## Comentarios y problemas
+¿La usaste y algo no anda bien, o te falta algo? Abre un **Issue** (pestaña *Issues* de este repositorio) y cuéntame:
+- qué estabas haciendo y qué pasó,
+- en qué aparato la usas (PC o teléfono, y el navegador o la versión de Android),
+- si puedes, una captura de pantalla.
+
+Ideas pendientes: fotogramas clave con movimiento entre ellos, que el fondo importado siga en los cuadros nuevos, mover y escalar un cuadro o capa entera, y probar bien el APK en distintos teléfonos.
+
+## Apoyar el proyecto
+MichiClip es gratis y de código libre. Si te sirve y quieres ayudarme a seguir desarrollando proyectos de código libre, puedes apoyar con una donación voluntaria. ¡Muchas gracias! 💜
+
+<!-- Cuando tengas tu enlace de donaciones (Ko-fi, Buy Me a Coffee, Patreon, PayPal…), escríbelo aquí, por ejemplo:
+👉 [Invítame un café](https://ko-fi.com/TU-USUARIO)
+y también en .github/FUNDING.yml para que aparezca el botón «Sponsor» arriba del repositorio. -->
