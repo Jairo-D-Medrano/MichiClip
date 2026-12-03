@@ -72,6 +72,8 @@ MichiClip es gratis y de código libre. Si te sirve y quieres ayudarme a seguir 
 
 Antes de enviar, comprueba que la dirección empieza con `0x4C430F` y termina con `D73D3`.
 
+<img src="assets/usdt-qr.png" alt="QR para donar USDT en la red Polygon POS" width="220">
+
 <!-- Donaciones desde Bolivia con Yape: cuando tengas el QR, guárdalo como assets/yape-qr.png y quita las marcas de comentario de esta línea:
 ### En Bolivia: Yape
 ![QR de Yape](assets/yape-qr.png)
