@@ -1,0 +1,14 @@
+out/
+dist/
+test/out/
+__pycache__/
+*.pyc
+# Android Studio
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+.DS_Store

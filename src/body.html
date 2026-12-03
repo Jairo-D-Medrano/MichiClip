@@ -1,0 +1,45 @@
+<div id="splash"><div id="splashCat"></div><div class="t">MichiClip</div><div class="s">Anima cuadro por cuadro</div></div>
+
+<div id="home" class="screen">
+  <header>
+    <div class="logo" id="homeLogo"></div>
+    <h1>MichiClip</h1>
+    <button class="ib" id="hMore" aria-label="Más opciones"></button>
+  </header>
+  <div id="folders" class="hidden"></div>
+  <div id="plist"></div>
+  <div id="empty" class="hidden"><div id="emptyCat"></div><b>¡Crea tu primera animación!</b><span>Toca el botón + para empezar a dibujar cuadro por cuadro.</span></div>
+  <button class="fab" id="hNew" aria-label="Nueva animación"></button>
+</div>
+
+<div id="editor" class="screen hidden">
+  <div id="etop">
+    <button class="ib" id="bBack" aria-label="Volver"></button>
+    <button id="ename"></button>
+    <button class="ib" id="bUndo" aria-label="Deshacer"></button>
+    <button class="ib" id="bRedo" aria-label="Rehacer"></button>
+    <button class="ib" id="bMore" aria-label="Más opciones"></button>
+  </div>
+  <div id="stage">
+    <canvas id="view"></canvas>
+    <div class="col" id="tools"></div>
+    <div class="col" id="side"></div>
+    <div id="selbar" class="hidden"></div>
+    <button id="zoomPill" class="hidden"></button>
+  </div>
+  <div id="ebottom">
+    <div id="ctrl">
+      <button class="ib" id="bPrev" aria-label="Cuadro anterior"></button>
+      <span id="fcount">1 / 1</span>
+      <button class="ib" id="bNext" aria-label="Cuadro siguiente"></button>
+      <button id="bPlay" aria-label="Reproducir"></button>
+      <button id="bFps">12 fps</button>
+      <span class="grow"></span>
+      <button class="ib" id="bDup" aria-label="Duplicar cuadro"></button>
+      <button class="ib" id="bAdd" aria-label="Agregar cuadro"></button>
+    </div>
+    <div id="strip"></div>
+  </div>
+</div>
+
+<div id="toast"></div>

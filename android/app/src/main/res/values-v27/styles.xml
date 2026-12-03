@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MichiClip" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/michi_purple</item>
+        <item name="android:statusBarColor">@color/michi_purple</item>
+        <item name="android:navigationBarColor">@color/michi_purple</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
