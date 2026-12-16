@@ -6,6 +6,9 @@ Versión actual: **1.9** (versionCode 11)
 
 > 🐱 Creada con la ayuda de una inteligencia artificial (**Claude**, de Anthropic) y abierta para todas las personas que quieran usarla para trabajar y crear sus animaciones. Si algo falla o se te ocurre algo, déjalo en [Issues](../../issues): tus comentarios ayudan a arreglarla.
 
+## Descargar 📲
+Baja el APK más nuevo desde **[Releases](https://github.com/Jairo-D-Medrano/MichiClip/releases/latest)**, ábrelo en tu teléfono y acepta «Instalar» (Android puede pedirte permitir apps de esta fuente).
+
 ## Qué tiene
 - Lápiz con 7 pinceles, borrador, relleno, formas, texto, lazo (con perspectiva), cuentagotas, simetría y regla
 - Hasta 6 capas con modos de mezcla, recorte y bloqueo de transparencia; papel cebolla; cuadrícula

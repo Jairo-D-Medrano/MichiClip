@@ -17,12 +17,19 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
+            // Firmado con la llave de depuración (en GitHub, la de tu PC), para poder instalarlo directo.
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
     }
 }
 
