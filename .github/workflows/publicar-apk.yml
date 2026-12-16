@@ -34,11 +34,23 @@ jobs:
             echo "::warning::Falta el secreto DEBUG_KEYSTORE_B64: solo se prueba que compile, sin crear release"
             echo "SIN_LLAVE=1" >> "$GITHUB_ENV"; exit 0
           fi
-          mkdir -p ~/.android
-          echo "$KS" | base64 -d > ~/.android/debug.keystore
+          echo "$KS" | base64 -d > "$RUNNER_TEMP/llave.keystore"
+          keytool -list -v -keystore "$RUNNER_TEMP/llave.keystore" -storepass android -alias androiddebugkey \
+            | grep -oP 'SHA256: \K.*' | tr -d ':' | tr 'A-F' 'a-f' > "$RUNNER_TEMP/huella.txt"
+          echo "Huella de la llave: $(cat "$RUNNER_TEMP/huella.txt")"
+          echo "FIRMA=-PllaveFirma=$RUNNER_TEMP/llave.keystore" >> "$GITHUB_ENV"
 
       - name: Compilar
-        run: ./gradlew --no-daemon assembleRelease
+        run: ./gradlew --no-daemon assembleRelease $FIRMA
+
+      - name: Comprobar la firma
+        if: env.SIN_LLAVE != '1'
+        run: |
+          AS=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          APK=$("$AS" verify --print-certs app/build/outputs/apk/release/app-release.apk | grep -oP 'certificate SHA-256 digest: \K.*' | head -1)
+          LLAVE=$(cat "$RUNNER_TEMP/huella.txt")
+          echo "APK: $APK"; echo "Llave: $LLAVE"
+          if [ "$APK" != "$LLAVE" ]; then echo "::error::El APK no quedó firmado con la llave de la PC. No se publica."; exit 1; fi
 
       - name: Nombrar el APK
         id: apk

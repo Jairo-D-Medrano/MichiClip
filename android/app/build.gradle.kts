@@ -14,6 +14,19 @@ android {
         versionName = "1.9"
     }
 
+    signingConfigs {
+        getByName("debug") {
+            // En GitHub, la Action pasa la llave de la PC de Jairo con -PllaveFirma=...
+            val llave = providers.gradleProperty("llaveFirma").orNull
+            if (llave != null) {
+                storeFile = file(llave)
+                storePassword = "android"
+                keyAlias = "androiddebugkey"
+                keyPassword = "android"
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
