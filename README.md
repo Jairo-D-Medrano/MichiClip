@@ -6,8 +6,14 @@ Versión actual: **1.9** (versionCode 11)
 
 > 🐱 Creada con la ayuda de una inteligencia artificial (**Claude**, de Anthropic) y abierta para todas las personas que quieran usarla para trabajar y crear sus animaciones. Si algo falla o se te ocurre algo, déjalo en [Issues](../../issues): tus comentarios ayudan a arreglarla.
 
-## Descargar 📲
-Baja el APK más nuevo desde **[Releases](https://github.com/Jairo-D-Medrano/MichiClip/releases/latest)**, ábrelo en tu teléfono y acepta «Instalar» (Android puede pedirte permitir apps de esta fuente).
+## 📲 Descargar e instalar en tu teléfono
+
+### 👉 [**Descargar MichiClip.apk**](https://github.com/Jairo-D-Medrano/MichiClip/releases/latest/download/MichiClip.apk)
+
+1. Toca el enlace de arriba desde tu teléfono Android.
+2. Abre el archivo descargado y toca «Instalar». Si Android pregunta, permite instalar apps de esta fuente.
+
+No necesitas Android Studio ni nada más: eso es solo para quien quiera cambiar el código.
 
 ## Qué tiene
 - Lápiz con 7 pinceles, borrador, relleno, formas, texto, lazo (con perspectiva), cuentagotas, simetría y regla
@@ -30,7 +36,7 @@ tools_icons.py  genera los íconos
 test/         pruebas con Playwright + Chrome (tamaño de teléfono 390×800)
 ```
 
-## Compilar el APK (Windows, Android Studio)
+## Para programadores: compilar el APK (Windows, Android Studio)
 1. Abre Android Studio → **Open** → la carpeta `android/` (la que tiene `settings.gradle.kts`) → **Trust Project**.
 2. Espera el **Gradle sync** (necesita internet la primera vez).
 3. **Build → Generate App Bundles or APKs → Generate APKs**.
