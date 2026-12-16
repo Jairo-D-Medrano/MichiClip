@@ -59,12 +59,16 @@ jobs:
         if: env.SIN_LLAVE != '1'
         env:
           GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.apk.outputs.v }}
+          NOTAS: "Descarga **MichiClip.apk**, ábrelo en tu teléfono y acepta «Instalar». Las versiones nuevas de esta página se instalan encima de la anterior. Si tu MichiClip lo compilaste tú en Android Studio, exporta tus animaciones antes: Android pedirá desinstalarlo y eso las borra."
         working-directory: .
         run: |
           TAG="${GITHUB_REF_NAME}"
-          case "$TAG" in v*) ;; *) TAG="v${{ steps.apk.outputs.v }}";; esac
-          gh release create "$TAG" "MichiClip-${{ steps.apk.outputs.v }}.apk" MichiClip.apk \
-            --title "MichiClip ${{ steps.apk.outputs.v }}" \
-            --notes "Descarga **MichiClip-${{ steps.apk.outputs.v }}.apk**, ábrelo en tu teléfono y acepta «Instalar». Si ya tienes MichiClip, se instala encima sin perder tus animaciones." \
-            --target "$GITHUB_SHA" || \
-          gh release upload "$TAG" "MichiClip-${{ steps.apk.outputs.v }}.apk" MichiClip.apk --clobber
+          case "$TAG" in v*) ;; *) TAG="v$V";; esac
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "MichiClip-$V.apk" MichiClip.apk --clobber
+            gh release edit "$TAG" --notes "$NOTAS"
+          else
+            gh release create "$TAG" "MichiClip-$V.apk" MichiClip.apk \
+              --title "MichiClip $V" --notes "$NOTAS" --target "$GITHUB_SHA"
+          fi
